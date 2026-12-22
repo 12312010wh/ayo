@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لآية 💌</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Playpen+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: #bfe3f5;
+    font-family: "Playpen Sans Arabic", cursive;
+    color: #4a2c4d;
+  }
+
+  /* الظرف المقفول */
+  #open {
+    font: inherit;
+    font-weight: 700;
+    font-size: 20px;
+    color: #4a2c4d;
+    background: #ffc2d4;
+    border: 3px dashed #fff;
+    border-radius: 18px;
+    padding: 36px 48px;
+    cursor: pointer;
+  }
+  #open span { display: block; font-size: 80px; }
+
+  /* الجواب */
+  #letter {
+    display: none;
+    width: 100%;
+    max-width: 460px;
+    background: #fffdf3;
+    border-top: 16px solid #ff8fab;
+    border-bottom: 16px solid #c3a6f2;
+    border-radius: 10px;
+    padding: 28px;
+    text-align: center;
+    transform: rotate(-1deg);
+  }
+
+  h1 {
+    font-family: "Caveat", cursive;
+    font-size: 46px;
+    line-height: 1.1;
+    color: #e0487a;
+    margin: 0;
+  }
+
+  h2 { margin: 8px 0; font-size: 34px; color: #7b57c2; }
+
+  /* سطور الكشكول */
+  .message {
+    text-align: right;
+    font-size: 18px;
+    line-height: 36px;
+    white-space: pre-line;
+    background: repeating-linear-gradient(transparent 0 35px, #cfe8f7 35px 36px);
+    min-height: 180px;
+  }
+</style>
+</head>
+<body>
+
+  <button id="open">
+    <span>💌</span>
+    <bdi>open it</bdi>
+  </button>
+
+  <div id="letter">
+    <div>🎈 🎂 🎀</div>
+    <h1 dir="ltr">Happy Birthday to you</h1>
+    <h2>Aya 🌷</h2>
+
+    <!-- اكتبي رسالتك بين السطرين دول -->
+    <p class="message">هلو أيوته عارف انه غالبااااااا هذا اللينك البسيط جدا الي انا عامله بنفسي مش هيوصلك مش عارف اقول ايه صراحه بس يلا كل سنه وانتي طيبه يا هبله واتمنى تكون حياتك سعيده وعلى فكره والله ما نسيت عيد ميلادك من زمان بفكر اعمل فيه ايه بس انتي اختفتي بدون سبب مش عاارف انا عملت ايه برضو االصراحه بس عادي هو حقك انك تعملي الي انتي عايزاه انا عامل الموقع دا يوم 9 مقبل عيد ميلادك بيوم وكنت عامل حاجه احسن من كدا بكتير بس ضغط المذاركه اتمنى اقدر اوصلك اللهديه البسيطه دي وعايز اقوولللللك اننننك اعبط واحده واعبط صاحبهعرفتها في حياتيٍ</p>
+    <!-- لحد هنا -->
+
+    <p>عبطك مميز بالنسبه لينا على فكره✨</p>
+    <div>🧸 🍓 🦋 💖</div>
+  </div>
+
+  <script>
+    const button = document.getElementById("open");
+    button.onclick = function () {
+      button.style.display = "none";
+      document.getElementById("letter").style.display = "block";
+    };
+  </script>
+
+</body>
+</html>
